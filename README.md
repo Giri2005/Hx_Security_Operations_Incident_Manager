@@ -39,8 +39,7 @@ Hx_Security_Operations_Incident_Manager/
     │   ├── Transactions.sql
     │   ├── Database_Design.md
     │   └── Data_Dictionary.md
-    ├── ER_Diagram/
-    │   └── SecurityOperations_ER_Diagram.mmd
+    │   └── ER_Diagram.png
     ├── entity/
     ├── exception/
     ├── main/
