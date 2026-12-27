@@ -1,0 +1,11 @@
+# Example configuration only. Replace values locally and never commit credentials.
+[sqlserver]
+server=YOUR_SQL_SERVER_INSTANCE
+database=SecurityOperationsDB
+ driver=ODBC Driver 18 for SQL Server
+ trusted_connection=yes
+
+[mongodb]
+connection_string=mongodb://localhost:27017/
+database=SecurityOperationsLogs
+collection=activity_logs
